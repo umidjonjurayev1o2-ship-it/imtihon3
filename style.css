@@ -1,0 +1,180 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+header{
+    background-color: rgb(255, 253, 253);
+    left: 0;
+    right: 0;
+    top: 0;
+    border: 2px solid palevioletred;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+
+}
+.contaner{
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0;
+
+}
+
+.aav{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 160px;
+}
+.title2{
+    color: palevioletred;
+}
+.title4{
+    color: rgb(3, 3, 3);
+}
+.title5{
+    color: palevioletred;
+    border: 2px solid palevioletred;
+    border-radius: 5px;
+    padding: 10px;
+}
+.chab_yoz{
+    color: #fcf7f7;
+}
+
+.chab{
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    gap: 50px;
+    margin-right: 200px;
+}
+.showcase{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 480px;
+    background-image: url(./image\ 4\ \(2\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+}
+
+.chab_botn{
+    width: 189px;
+    height: 47px;
+    background-color: palevioletred;
+    border-radius: 4px;
+}
+h1{
+    font-family: Open Sans Condensed;
+font-weight: 700;
+font-size: 36px;
+leading-trim: NONE;
+line-height: 120%;
+letter-spacing: 0px;
+display: flex;
+justify-content: center;
+}
+.orta{
+display: flex;
+justify-content: center;
+gap: 50px;
+}
+.orta_chap{
+    display:flex ;
+    width: 600px;
+    height: 96px;
+    flex-direction: column;
+}
+h3{
+  padding-bottom: 20px;  
+}
+.pas{
+display: flex;
+justify-content: center;
+gap: 50px;
+margin-top: 80px;
+}
+.pas_chap{
+    display:flex ;
+    width: 600px;
+    height: 96px;
+    flex-direction: column;
+}
+.bag{
+    height: 600px;
+    background-color: rgb(76, 76, 233);
+}
+h1{
+   display: flex;
+justify-content: center; 
+}
+
+.xarita{
+display: flex;
+justify-content: space-around;
+
+}
+
+
+
+form {
+  background: rgb(253, 251, 253);
+  width: 500px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  justify-content: center;
+  p10
+}
+
+
+button {
+  width: 100%;
+  height: 30px;
+  background: #38CC8B;
+  color: white;
+  border: none; 
+}
+
+.massage{
+  align-items: center;
+}
+
+input{
+    padding: 10px;
+}
+
+.cvb{
+    display: flex;
+    align-items: center;
+    color: red;
+}
+.cantaner{
+    background-color: black;
+}
+.umidlar{
+    display: flex;
+    justify-content: space-evenly;
+}
+.lol1{
+    color: rgb(255, 6, 6);
+}
+li{
+    color: white;
+}
